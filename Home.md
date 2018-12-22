@@ -1,2 +1,4 @@
 Welcome to the Tiny-C-Compiler wiki!
-dalao nb
+
+All you need to know is dalao nb
+
